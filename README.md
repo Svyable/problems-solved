@@ -31,3 +31,7 @@ Be explicit about what was checked. Do not imply that a conjecture is proven, a 
 - Publish routine logs every hour. Reserve celebratory notifications for **interesting, independently supported findings**.
 
 *Automated research can be valuable without producing a proof. Its evidence and failures belong in the record too.*
+
+## License
+
+Original work in this repository is licensed under the [Apache License, Version 2.0](LICENSE). Linked papers and sources keep their own terms.
